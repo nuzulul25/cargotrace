@@ -37,3 +37,6 @@ cargotrace_hosting.sql
 
 # Other hosting configuration
 /fly.toml
+
+# EthioDeploy local project link
+/.ethiodeploy/
